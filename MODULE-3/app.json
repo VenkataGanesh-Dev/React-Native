@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "MODULE-3-FRESH",
-    "slug": "MODULE-3-FRESH",
+    "name": "MODULE-3",
+    "slug": "module-3",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "module3fresh",
+    "scheme": "module3",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
