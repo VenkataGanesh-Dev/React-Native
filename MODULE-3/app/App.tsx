@@ -1,21 +1,25 @@
-import PartsOneToFour from "./PART-01-to-04/App";
-import PartFive from "./PART-05/App";
+import { NavigationContainer } from "@react-navigation/native";
+import { createDrawerNavigator } from "@react-navigation/drawer";
+import Home from "./PART-05/navigation/screens/home";
+import Details from "./PART-05/navigation/screens/details";
+import Profile from "./PART-05/navigation/screens/profile";
 
-// For each new exercise, add an import above and a matching entry here.
-const exercises = new Map([
-  ["PART-01-to-04", PartsOneToFour],
-  ["PART-05", PartFive],
-]);
+const Drawer = createDrawerNavigator();
 
-// Keep Part 5 as the default when PowerShell hasn't selected an exercise.
-const activePart = process.env.EXPO_PUBLIC_ACTIVE_PART || "PART-05";
-const Exercise = exercises.get(activePart);
-
-if (!Exercise) {
-  throw new Error(
-    `Unknown exercise "${activePart}". Choose one of ${[...exercises.keys()].join(", ")}.`,
+function MyDrawer() {
+  return (
+    <Drawer.Navigator>
+      <Drawer.Screen name="Home" component={Home} />
+      <Drawer.Screen name="Details" component={Details} />
+      <Drawer.Screen name="Profile" component={Profile} />
+    </Drawer.Navigator>
   );
 }
 
-const ActiveApp = Exercise;
-export default ActiveApp;
+export default function App() {
+  return (
+    <NavigationContainer>
+      <MyDrawer />
+    </NavigationContainer>
+  );
+}
