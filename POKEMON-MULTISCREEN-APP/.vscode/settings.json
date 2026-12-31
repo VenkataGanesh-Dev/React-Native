@@ -1,0 +1,11 @@
+{
+  "[typescriptreact][javascriptreact]": {
+    "editor.tabCompletion": "onlySnippets",
+    "editor.snippetSuggestions": "top"
+  },
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  }
+}
